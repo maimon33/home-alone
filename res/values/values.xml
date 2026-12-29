@@ -1,0 +1,7 @@
+<resources>
+  <string name="guard_desc">Keeps Home Alone on screen. It only sees which app is in front, never what is on the screen.</string>
+  <style name="Kiosk" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+    <item name="android:windowBackground">@android:color/black</item>
+  </style>
+  <style name="Settings" parent="@android:style/Theme.Material"/>
+</resources>
